@@ -1,7 +1,7 @@
 # Amazon Revenue & Fulfillment Analytics Platform
 
 ## 📌 Executive Summary
-This project transforms 128,000+ raw, unorganized Amazon sales records into a high-performance relational analytics system and an executive-ready Power BI reporting engine. By standardizing spatial-temporal schema anomalies and tracking multi-channel fulfillment pathways, the analysis identified **₹71.67M in net realized revenue** while exposing a **15.23% order cancellation rate** that accounts for **₹6.92M in uncaptured revenue potential**.
+This project transforms 128,000+ raw, unorganized Amazon sales records into a high-performance relational analytics system and an executive-ready Power BI reporting engine. By standardizing spatial-temporal schema anomalies and tracking multi-channel fulfillment pathways, the analysis identified **₹71.67M in net realized revenue** while exposing a **14.2% order cancellation rate** that accounts for **₹6.92M in uncaptured revenue potential**.
 
 ## 🎯 Business Problem
 * **Background:** Rapid e-commerce growth often leads to operational leaks, stockout cancellations, and unoptimized inventory allocation across multi-channel fulfillment models (Amazon FBA vs. Merchant Direct).
@@ -16,12 +16,12 @@ This project transforms 128,000+ raw, unorganized Amazon sales records into a hi
   * **Documentation & Reporting:** GitHub Markdown, Python (ReportLab PDF Generation)
 
 ## 💡 Key Insights & Findings
-1. **Product Portfolio Revenue Concentration:** Over **79.6% of net sales revenue** (₹57.03M) is driven by just two categories: **Set (49.9% / ₹35.73M)** and **Kurta (29.7% / ₹21.30M)**, while categories like *Saree* and *Dupatta* account for less than **0.3%** combined.
-2. **Operational Leakage & Order Cancellations:** The overall order cancellation rate stands at **15.23%** across 120,378 distinct orders, causing a total gross revenue loss of **₹6,919,284.30** primarily due to stockouts and pre-courier handoff delays.
-3. **Fulfillment Channel Dominance:** Amazon FBA (Fulfilled by Amazon) generates **70.6% of total net revenue** and demonstrates higher order completion rates and ticket sizes compared to Merchant-fulfilled (*Easy Ship*) orders.
+1. **Product Portfolio Revenue Concentration:** Over **77.0% of net sales revenue** (₹55.16M) is driven by just two categories: **Set (49.9% / ₹35.73M)** and **Kurta (27.1% / ₹19.43M)**, while all remaining small categories (including *Saree* and *Dupatta*) account for less than **1%** combined.
+2. **Operational Leakage & Order Cancellations:** The overall order cancellation rate stands at **14.2%** of 128,975 order lines (120,378 distinct orders), causing a total gross revenue loss of **₹6,919,284.30**.
+3. **Fulfillment Channel Dominance:** Amazon FBA (Fulfilled by Amazon) generates **70.6% of total net revenue** (₹50.59M) and shows a lower cancellation rate (**12.8%**) than Merchant-fulfilled (*Easy Ship*) orders (**17.5%**). Average order value is nearly identical across the two channels (about ₹647 vs ₹650).
 
 ## 🚀 Actionable Business Recommendations
-1. **Automate Inventory Syncs (Short-term Action):** Implement real-time automated API stock-level synchronizations between warehouse inventory management systems (WMS) and Amazon Seller Central to eliminate out-of-stock cancellations and recover up to **₹6.9M in leaked revenue**.
+1. **Automate Inventory Syncs (Short-term Action):** Implement real-time automated API stock-level synchronizations between warehouse inventory management systems (WMS) and Amazon Seller Central to reduce cancellations and recover up to **₹6.9M in leaked revenue**.
 2. **Reallocate Capital & Shift Fulfillment Strategy (Long-term Strategy):** Transition high-margin *Set* and *Kurta* SKUs fully to Amazon FBA to leverage faster shipping SLAs, while reducing safety stock capital bound to low-performing categories (*Sarees* and *Dupattas*).
 
 ## 🖼️ Dashboard Preview
